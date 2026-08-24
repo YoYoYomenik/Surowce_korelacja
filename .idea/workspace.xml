@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4c4078fa-1802-4f41-8f7b-f2fd203ba0fa" name="Changes" comment="Pierwszy commit">
-      <change afterPath="$PROJECT_DIR$/dane.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
-    </list>
+    <list default="true" id="4c4078fa-1802-4f41-8f7b-f2fd203ba0fa" name="Changes" comment="Ściągnięte notowania surowców" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -71,11 +67,20 @@
       <option name="project" value="LOCAL" />
       <updated>1787591297393</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Ściągnięte notowania surowców">
+      <option name="closed" value="true" />
+      <created>1787593417040</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1787593417040</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Pierwszy commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Pierwszy commit" />
+    <MESSAGE value="Ściągnięte notowania surowców" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ściągnięte notowania surowców" />
   </component>
 </project>
