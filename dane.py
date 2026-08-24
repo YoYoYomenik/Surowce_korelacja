@@ -12,6 +12,7 @@ surowce = {
     "Zloto": "GC=F",
     "Srebro": "SI=F",
     "Miedz": "HG=F",
+    "Aluminium": "ALI=F",
     "Platyna": "PL=F",
     "Pallad": "PA=F",
 
@@ -42,6 +43,17 @@ surowce = {
 }
 
 tickery = list(surowce.values())
+tytuly=list(surowce.keys())
 dane=yf.download(tickery, start="2001-01-01", end="2026-01-01")
+
+nazwy = {val: k for k, val in surowce.items()}
+
+dane=dane.rename(columns=nazwy)
 print(dane.head(5))
-dane.to_csv("surowce.csv")
+print(dane.info())
+
+dane_otwarcia=dane["Open"]
+print(dane_otwarcia.head(5))
+
+dane.to_csv("surowce_wszystkie.csv")
+dane_otwarcia.to_csv("surowce_otwarcia.csv")

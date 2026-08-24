@@ -4,11 +4,23 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4c4078fa-1802-4f41-8f7b-f2fd203ba0fa" name="Changes" comment="Ściągnięte notowania surowców" />
+    <list default="true" id="4c4078fa-1802-4f41-8f7b-f2fd203ba0fa" name="Changes" comment="Ściągnięte notowania surowców">
+      <change afterPath="$PROJECT_DIR$/badanie_korelacji.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dane.py" beforeDir="false" afterPath="$PROJECT_DIR$/dane.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/surowce.csv" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -22,7 +34,7 @@
 }]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
-    "url": "https://github.com/YoYoYomenik/Surowce.git",
+    "url": "https://github.com/YoYoYomenik/Surowce_korelacja.git",
     "accountId": "41af7461-4fda-4414-ba06-17bd807f32c2"
   }
 }]]></component>
@@ -37,6 +49,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.badanie_korelacji.executor": "Run",
     "Python.dane.executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
